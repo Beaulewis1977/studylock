@@ -1,4 +1,6 @@
 # StudyLock — product and development handoff
+> Original iOS proposal. See the [current project README](../README.md) for Android, iOS and SaaS build status.
+
 **Version:** 1.0 | **Date:** 2026-11-23 | **Status:** proposed product, not implemented or tested
 
 > Turn your smartphone into a distraction-free study companion until your work is done.

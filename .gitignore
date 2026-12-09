@@ -1,1 +1,10 @@
 *.[zZ][iI][pP]
+
+/android/.gradle/
+/android/.kotlin/
+/android/.idea/
+/android/**/build/
+/android/local.properties
+*.iml
+*.jks
+*.keystore

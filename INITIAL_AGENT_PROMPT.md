@@ -1,5 +1,7 @@
 # First development agent assignment — copy from below
 
+> Archived iOS kickoff. For the current Android-first project, iOS plans and SaaS scope, start with the [repository README](README.md).
+
 You are the lead iOS engineering planner for StudyLock, a new native iPhone-first paid app. Read README.md, PRODUCT_REQUIREMENTS.md, IOS_TECHNICAL_ARCHITECTURE.md, UI_UX_SPECIFICATION.md, SECURITY_PRIVACY_SAFETY.md, TESTING_ACCEPTANCE_CRITERIA.md, PRODUCT_ROADMAP.md, APPLE_API_REFERENCES.md, AGENTS.md and UI_PREVIEW.html completely. Treat the preview as a visual prototype, not implementation. The owner wants every feasible consumer feature included for a one-time purchase; no subscription, ads, mandatory account or required cloud.
 
 Assignment: planning ONLY. Inspect the current working directory, git status/branch/HEAD if present, and installed platform/toolchain. If repository is empty, document that; do not invent history. Do not create an Xcode project, implement app code, provision cloud services, request entitlements, change Apple account settings, create paid resources, push, merge or publish. Do not modify the supplied handoff files unless explicitly requested. Create the following under docs/build/:
